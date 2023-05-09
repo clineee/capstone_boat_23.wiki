@@ -3,4 +3,5 @@ When installing this system from the ground up there are some systems that may n
 ```sudo apt install ros-humble-geographic-msgs
 sudo apt install ros-humble-xacro
 sudo apt install ros-humble-twist-mux
-sudo apt install ros-humble-robot-localization```
+sudo apt install ros-humble-robot-localization
+```
