@@ -44,7 +44,7 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
 	ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
 nav2 will start about 3 seconds after the sim starts
 
-* To run gps waypoint follower, "cd capstone_boat_23/src/articubot_one/launch" and type this command: 
-python3 gpswaypointfollower.py ../config/gpswaypoints.yaml
+* To run gps waypoint follower, change to the directory `capstone_boat_23/src/articubot_one/launch` and use this command: 
+```python3 gpswaypointfollower.py ../config/gpswaypoints.yaml```
 
 
