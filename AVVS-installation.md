@@ -1,7 +1,52 @@
 # Intro
-The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oceanic research vessel owned by the Oregon State University College of Earth, Ocean, and Atmospheric Sciences and make it autonomous. The vessel is for studying the interactions of salt-fresh water interfaces, often in areas with irregular magnetic fields making standard radio control systems difficult to operate. So the AVVS needs to be able to identify and navigate around glaciers, other boats, and contend with currents and winds without constant communication with the researchers overseeing it. The goal of this system is to have full pathfinding and navigation based on environmental input.
+The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oceanic research vessel owned by the Oregon State University College of Earth, Ocean, and Atmospheric Sciences and make it autonomous. The vessel is for studying the interactions of salt-fresh water interfaces, often in areas with irregular magnetic fields making standard radio control systems difficult to operate. So the AVVS needs to be able to identify and navigate around glaciers, other boats, and contend with currents and winds without constant communication with the researchers overseeing it. The goal of this system is to have full pathfinding and navigation based on environmental input. 
+
+#Installation and Operation
+Currently this system is split between 2 branches, LIDAR and Robolocalization. These branches are intended to be fully integrated together further into the development process. The two branches have slightly different running instructions but near identicalinstallation instructions at the moment that are listed below. 
 
 ## Installation
+1. Use the ROS2 docs to [Install ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) (LINUX STRONGLY RECOMMENDED).
+ * NOTE: you might need to init rosdep before installing the dependencies, which can also be found in the ROS2 Humble docs
 
-### LIDAR branch
-### Robolocalization branch
+2. Clone the desired branch from this repo
+
+3. Install dependencies:
+
+   * `rosdep install --from-path src`
+
+ * If that gives you issues try:
+
+   * `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble`
+
+3. Building
+
+ * `source /opt/ros/humble/local_setup.bash`
+
+ * In the head directory (capstone_boat_23)
+
+ * `colcon build`
+
+ * `source install/setup.bash`
+
+ * NOTE: If you use a different shell (csh, ect) there are different scripts
+
+
+## Running the LIDAR branch
+
+ * Run these two commands in two seperate terminals or :
+
+   * `ros2 launch multiple_object_tracking_lidar multiple_object_tracking_lidar.launch.py`
+
+   * `ros2 run lidar_faker faker`
+
+ * NOTE: To run anything, you need to do both of the source commands first
+
+## Running the Robolocalization branch
+* Now to start sim and nav2 simply run:
+	ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
+nav2 will start about 3 seconds after the sim starts
+
+* To run gps waypoint follower, "cd capstone_boat_23/src/articubot_one/launch" and type this command: 
+python3 gpswaypointfollower.py ../config/gpswaypoints.yaml
+
+
