@@ -11,11 +11,9 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
 2. Clone the desired branch from this repo
 
 3. Install dependencies:
-
    * `rosdep install --from-path src`
 
  * If that gives you issues try:
-
    * `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble`
 
 3. Building
