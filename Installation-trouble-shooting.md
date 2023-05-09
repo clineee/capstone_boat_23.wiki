@@ -34,5 +34,6 @@ If the outputs on both terminals is identical after the `printenv` command then 
 
 ## Source install error
 Certain parts of this program uses auto generated filepaths, which can sometimes do not get properly mapped.
+
 If running source commands return errors, check the `src/install.bash` file for the correct filepath. 
 The `COLCON_CURRENT_PREFIX` should be targeting your `capstone_boat_23/src/install/local_setup.bash`.
