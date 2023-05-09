@@ -9,7 +9,7 @@ sudo apt install ros-humble-robot-localization
 ```
 
 ## Cmake error
-Cmake may be unable to find a target when trying to build the system. In the file 'home/user/capstone_boat_23/src/articubot_one/CMakeLists.txt' try modifiying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
+Cmake may be unable to find a target when trying to build the system. In the file 'capstone_boat_23/src/articubot_one/CMakeLists.txt' try modifiying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
 Example of what the full block looks like:
 ```
 install(PROGRAMS
@@ -31,4 +31,4 @@ If the outputs on both terminals is identical after the `printenv` command then 
 
 ## Source install error
 Certain parts of this program uses auto generated filepaths, which can sometimes not get get properly mapped
-If running source commands return errors, check `src/install.bash`. The `COLCON_CURRENT_PREFIX` should be targeting your `home/user/capstone_boat_23/src/install/local_setup.bash`
+If running source commands return errors, check the `src/install.bash` file. The `COLCON_CURRENT_PREFIX` should be targeting your `capstone_boat_23/src/install/local_setup.bash`
