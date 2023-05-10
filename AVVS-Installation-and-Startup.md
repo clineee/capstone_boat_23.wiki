@@ -4,7 +4,7 @@ The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oc
 #Installation and Operation
 Currently this system is split between 2 branches, LIDAR and Robolocalization. These branches are intended to be fully integrated together further into the development process. The two branches have slightly different running instructions but near identicalinstallation instructions at the moment that are listed below. 
 
-# Installation
+## General Installation of the systems
 1. Use the ROS2 docs to [Install ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) (LINUX STRONGLY RECOMMENDED).
  * NOTE: you might need to init rosdep before installing the dependencies, which can also be found in the ROS2 Humble docs
 
@@ -29,7 +29,7 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
  * NOTE: If you use a different shell (csh, ect) there are different scripts
 
 
-# Running the LIDAR branch
+## Running the LIDAR branch
 
  * Run these two commands in two seperate terminals or :
 
@@ -42,7 +42,7 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
  * NOTE: To run anything, you need to do both of the source commands first
 
 
-# Running the Robolocalization branch
+## Running the Robolocalization branch
 * Now to start sim and nav2 simply run:
 	ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
 nav2 will start about 3 seconds after the sim starts
