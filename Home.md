@@ -28,7 +28,7 @@ To the authors' best knowledge, there are no currently existing autonomous naval
 
 For all questions about this project (technical or otherwise), please contact [Dr. Jonathan Nash](mailto:nashj@oregonstate.edu) or [Jasmine Nahorniak](mailto:jasmine.nahorniak@oregonstate.edu). They can direct you to current maintainers of this project or contact the original developers if necessary.
 
-# Authors
+## Authors
 
 - [Parker Carlson](https://www.github.com/thefxperson)
 - [Sammy Jazdak](https://www.github.com/SamuelJazdak2)
