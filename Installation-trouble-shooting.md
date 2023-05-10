@@ -12,7 +12,7 @@ sudo apt install ros-humble-robot-localization
 ```
 
 # Cmake error
-Cmake may be unable to find a target when trying to build the system. In the file 'capstone_boat_23/src/articubot_one/CMakeLists.txt' try modifiying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
+Cmake may be unable to find a target when trying to build the system. In the file `capstone_boat_23/src/articubot_one/CMakeLists.txt` try modifiying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
 Example of what the full block looks like:
 ```
 install(PROGRAMS
