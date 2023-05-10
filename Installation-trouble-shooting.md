@@ -22,9 +22,9 @@ install(PROGRAMS
 )
 ```
 
-# Terminals not communicating with each other:
+# Terminal de-sync:
 
-This issue is likely caused by the environment variables of the multiple terminals not being synced with each other. Run the below commands with the same `ROS_DOMAIN_ID` number. 
+At times the multiple terminals will be unable to communicate with each other. This issue is likely caused by the environment variables of the multiple terminals not being synced with each other. Run the below commands with the same `ROS_DOMAIN_ID` number. 
 ```
 echo "export ROS_DOMAIN_ID=111" >> ~/.bashrc
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc~
