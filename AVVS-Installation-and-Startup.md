@@ -34,10 +34,13 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
  * Run these two commands in two seperate terminals or :
 
    * `ros2 launch multiple_object_tracking_lidar multiple_object_tracking_lidar.launch.py`
+      * This terminal will be outputting a datastream of what information the  LIDAR system is seeing that can be used for navigation once integrated.
 
    * `ros2 run lidar_faker faker`
+      * This Terminal will output tuples of test data that is in the same format that the LIDAR sensor does. In real world and simulation testing this program will be replaced by sensors or simulation of sensors that is accurate to the environment the system is Navigating
 
  * NOTE: To run anything, you need to do both of the source commands first
+
 
 # Running the Robolocalization branch
 * Now to start sim and nav2 simply run:
@@ -47,4 +50,4 @@ nav2 will start about 3 seconds after the sim starts
 * To run gps waypoint follower, change to the directory `capstone_boat_23/src/articubot_one/launch` and use this command: 
 ```python3 gpswaypointfollower.py ../config/gpswaypoints.yaml```
 
-
+**Needs to be added:** Information on how to open RVIZ2 and Gazebo should look to the user when running the program
