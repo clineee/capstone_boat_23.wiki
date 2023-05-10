@@ -2,17 +2,17 @@
 The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oceanic research vessel owned by the Oregon State University College of Earth, Ocean, and Atmospheric Sciences and make it autonomous. The vessel is for studying the interactions of salt-fresh water interfaces, often in areas with irregular magnetic fields making standard radio control systems difficult to operate. So the AVVS needs to be able to identify and navigate around glaciers, other boats, and contend with currents and winds without constant communication with the researchers overseeing it. The goal of this system is to have full pathfinding and navigation based on environmental input. 
 
 #Installation and Operation
-Currently this system is split between 2 branches, LIDAR and Robolocalization. These branches are intended to be fully integrated together further into the development process. The two branches have slightly different running instructions but near identicalinstallation instructions at the moment that are listed below. 
+Currently this system is split between 2 branches, LIDAR and Robolocalization. These branches are intended to be fully integrated together further into the development process. The two branches have slightly different running instructions, but near identical installation instructions that are listed below. 
 
 ## General Installation of the systems
 
-NOTE: If you use a different shell (csh, ect) replace `.bash` with the file extentsion for your given shell.
+**NOTE:** If you use a different shell (csh, ect) replace `.bash` with the file extension for your given shell.
 
 1. Use the ROS2 docs to [Install ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) (LINUX STRONGLY RECOMMENDED).
- * NOTE: you might need to init rosdep before installing the dependencies, which can also be found in the ROS2 Humble docs
+**NOTE:** you might need to init rosdep before installing the dependencies, which can also be found in the ROS2 Humble docs
 
-2. Clone the desired branch from this repo
-)
+2. Clone the desired branch from the Github repo
+
 3. Install dependencies from the head directory of the project (capstone_boat_23 by default):
    * `rosdep install --from-path src`
 
