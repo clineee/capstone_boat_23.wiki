@@ -1,12 +1,29 @@
 # AVVS: Autonomous Vessel Vision System
 
+![](https://github.com/clineee/capstone_boat_23/blob/master/little_boat.png)
+
 The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oceanic research vessel owned by the Oregon State University College of Earth, Ocean, and Atmospheric Sciences and make it autonomous. The vessel is for studying the interactions of salt-fresh water interfaces, often in areas with irregular magnetic fields making standard radio control systems difficult to operate. So the AVVS needs to be able to identify and navigate around glaciers, other boats, and contend with currents and winds without constant communication with the researchers overseeing it. The goal of this system is to have full pathfinding and navigation based on environmental input.
 
 # Our Work
 
-The 2022 OSU capstone group has extendend the functionality of camera-based object detection done by a 2020 capstone group. The 2022 group added support for a LIDAR sensor and improved local mapping capabilities to enable the implementation of a robust pathfinding algorithm. To help with testing and simulation, the 2022 group is using Robot Operating System 2 (ROS2), a professional open source toolchain, to do simulation and development. Our work has included adapting code from the original 2020 capstone group, porting & refactoring packages from outdated ROS versions, developing new code for simulation, boat localization, and pathfinding. In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
+The 2022 OSU capstone group has extendend the functionality of camera-based object detection done by a 2020 capstone group. The 2022 group added support for a LIDAR sensor and improved local mapping capabilities to enable the implementation of a robust pathfinding algorithm. To help with testing and simulation, the 2022 group is using Robot Operating System 2 (ROS2), a professional open source toolchain, to do simulation and development. Our work has included adapting code from the original 2020 capstone group, porting & refactoring packages from outdated ROS versions, developing new code for simulation, boat localization, and pathfinding.
 
-## Future work :
+![](https://github.com/clineee/capstone_boat_23/blob/master/capstone_system.png)
+
+Module in the above diagram roughly correspond to subfolders in the GitHub repo:
+```
+[branch]/path/to/submodule                       :  features
+
+[master]/articubot_one                           :  Local Area Mapping, Absolute to Relative Position Conversion
+[lidar]/src/lidar_transform                      :  Point Cloud Processing
+[lidar]/src/slidar_ros2                          :  Physical LIDAR data read
+[lidar]/src/multiple_object_tracking_lidar_ros2  :  Object Detection & Tracking
+[lidar]/src/lidar_faker                          :  LIDAR data simulator
+```
+
+In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
+
+Future work includes:
 ```
 	-Improved navigation
 	-Total system integration of all modules	
