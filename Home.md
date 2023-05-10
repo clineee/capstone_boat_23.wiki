@@ -23,7 +23,7 @@ Module in the above diagram roughly correspond to subfolders in the GitHub repo:
 
 In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
 
-Future work includes:
+## Future work includes:
 ```
 	-Improved navigation
 	-Total system integration of all modules	
