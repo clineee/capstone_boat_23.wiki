@@ -2,19 +2,13 @@ Welcome to the capstone_boat_23 wiki!
 
 # AVVS: Autonomous Vessel Vision System
 
-<img src="./little_boat.png" width=40%, height=40% />
-
 The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oceanic research vessel owned by the Oregon State University College of Earth, Ocean, and Atmospheric Sciences and make it autonomous. The vessel is for studying the interactions of salt-fresh water interfaces, often in areas with irregular magnetic fields making standard radio control systems difficult to operate. So the AVVS needs to be able to identify and navigate around glaciers, other boats, and contend with currents and winds without constant communication with the researchers overseeing it. The goal of this system is to have full pathfinding and navigation based on environmental input.
 
 ## Our Work
 
-The 2022 OSU capstone group has extendend the functionality of camera-based object detection done by a 2020 capstone group. The 2022 group added support for a LIDAR sensor and improved local mapping capabilities to enable the implementation of a robust pathfinding algorithm. To help with testing and simulation, the 2022 group is using Robot Operating System 2 (ROS2), a professional open source toolchain, to do simulation and development. Our work has included adapting code from the original 2020 capstone group, porting & refactoring packages from outdated ROS versions, developing new code for simulation, boat localization, and pathfinding.
+The 2022 OSU capstone group has extendend the functionality of camera-based object detection done by a 2020 capstone group. The 2022 group added support for a LIDAR sensor and improved local mapping capabilities to enable the implementation of a robust pathfinding algorithm. To help with testing and simulation, the 2022 group is using Robot Operating System 2 (ROS2), a professional open source toolchain, to do simulation and development. Our work has included adapting code from the original 2020 capstone group, porting & refactoring packages from outdated ROS versions, developing new code for simulation, boat localization, and pathfinding. In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
 
-<img src="./capstone_system.png" width=40%, height=40% />
-
-In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
-
-Future work includes:
+## Future work :
 ```
 	-Improved navigation
 	-Total system integration of all modules	
@@ -29,7 +23,6 @@ While the previous capstone group managed to develop an object classification sy
 ROS2 provides a unifying framework for autonomous vehicle development which allows for rapid prototyping and iteration. Further, it is integrated with Gazebo, a high quality simulation environment. This allows early and consistent testing of our system without costly and time consuming trips. 
 
 To the authors' best knowledge, there are no currently existing autonomous naval vessels. This system has been custom designed to meet the needs of OSU's College of Earth, Ocean, and Atmospheric Sciences. Our system enables more reliable study of glaciers and other arctic ocean environments than the existing control system.
-
 
 ## Contact Us
 
