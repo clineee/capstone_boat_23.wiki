@@ -12,15 +12,6 @@ The 2022 OSU capstone group has extendend the functionality of camera-based obje
 
 <img src="./capstone_system.png" width=40%, height=40% />
 
-Module in the above diagram roughly correspond to subfolders in the GitHub repo:
-```
-[branch]/path/to/submodule                       :  features
-
-[master]/articubot_one                           :  Local Area Mapping, Absolute to Relative Position Conversion
-[lidar]/src/lidar_transform                      :  Point Cloud Processing
-[lidar]/src/slidar_ros2                          :  Physical LIDAR data read
-[lidar]/src/multiple_object_tracking_lidar_ros2  :  Object Detection & Tracking
-[lidar]/src/lidar_faker                          :  LIDAR data simulator
 ```
 
 In the current build, there are systems for detecting objects with LIDAR, cameras, as well as mapping and pathfinding. The sensor systems are not yet integrated with the mapping and pathfinding, and the pathfinding is still using ROS2's basic parameters. All systems need and to be fine-tuned before real usage.
@@ -41,45 +32,6 @@ ROS2 provides a unifying framework for autonomous vehicle development which allo
 
 To the authors' best knowledge, there are no currently existing autonomous naval vessels. This system has been custom designed to meet the needs of OSU's College of Earth, Ocean, and Atmospheric Sciences. Our system enables more reliable study of glaciers and other arctic ocean environments than the existing control system.
 
-## Getting Started & Documentation
-
-1. [Install ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) (LINUX STRONGLY RECOMMENDED).
-
-2. Clone this repo.
-
-3. Install dependencies:
-
-   * `rosdep install --from-path src`
-
- * If that gives you issues try:
-
-   * `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble`
-
- * NOTE: you might need to init rosdep first, google it/use ROS2 Humble docs
-
-4. Building
-
- * `source /opt/ros/humble/local_setup.bash`
-
- * In the head directory (capstone_boat_23)
-
- * `colcon build`
-
- * `source install/setup.bash`
-
- * NOTE: If you use a different shell (csh, ect) there are different scripts
-
-5. Running
-
- * LIDAR Object Detection & Simulation (in two terminal/tmux windows):
-
-   * `ros2 launch multiple_object_tracking_lidar multiple_object_tracking_lidar.launch.py`
-
-   * `ros2 run lidar_faker faker`
-
- * NOTE: To run anything, you need to do both of the source commands first
-
-NOTE: comprehensive documentation is currently under development. Currently, documentation is accessible via code comments. For technical questions, contact the developers (see below).
 
 ## Contact Us
 
