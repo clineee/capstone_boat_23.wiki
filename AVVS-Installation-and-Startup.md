@@ -5,29 +5,27 @@ The Autonomous Vessel Vision System (AVVS) is designed to take a pre-existing oc
 Currently this system is split between 2 branches, LIDAR and Robolocalization. These branches are intended to be fully integrated together further into the development process. The two branches have slightly different running instructions but near identicalinstallation instructions at the moment that are listed below. 
 
 ## General Installation of the systems
+
+NOTE: If you use a different shell (csh, ect) replace `.bash` with the file extentsion for your given shell.
+
 1. Use the ROS2 docs to [Install ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) (LINUX STRONGLY RECOMMENDED).
  * NOTE: you might need to init rosdep before installing the dependencies, which can also be found in the ROS2 Humble docs
 
 2. Clone the desired branch from this repo
-
-3. Install dependencies:
+)
+3. Install dependencies from the head directory of the project (capstone_boat_23 by default):
    * `rosdep install --from-path src`
 
  * If that gives you issues try:
    * `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble`
 
 3. Building
+   *Run the following commands to build the project, be su
+    * `source /opt/ros/humble/local_setup.bash`
 
- * `source /opt/ros/humble/local_setup.bash`
+    * `colcon build`
 
- * In the head directory (capstone_boat_23)
-
- * `colcon build`
-
- * `source install/setup.bash`
-
- * NOTE: If you use a different shell (csh, ect) there are different scripts
-
+    * `source install/setup.bash`
 
 ## Running the LIDAR branch
 
