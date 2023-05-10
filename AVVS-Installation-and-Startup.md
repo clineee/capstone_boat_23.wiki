@@ -39,8 +39,6 @@ Currently this system is split between 2 branches, LIDAR and Robolocalization. T
    * `ros2 run lidar_faker faker`
       * This Terminal will output tuples of test data that is in the same format that the LIDAR sensor does. In real world and simulation testing this program will be replaced by sensors or simulation of sensors that is accurate to the environment the system is navigating
 
- * NOTE: To run anything, you need to do both of the source commands first
-
 
 ## Running the Robolocalization branch
 * Now to start sim and nav2 simply run:
