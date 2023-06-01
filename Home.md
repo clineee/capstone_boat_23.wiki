@@ -12,7 +12,7 @@ The 2022 OSU capstone group has extendend the functionality of camera-based obje
 
 Module in the above diagram roughly correspond to subfolders in the GitHub repo:
 ```
-capstone_boat_23/path/to/submodule               :  features
+[master]/path/to/submodule                       :  features
 
 [master]/research_vessel                         :  Local Area Mapping, Absolute to Relative Position Conversion
 [lidar]/src/lidar_transform                      :  Point Cloud Processing
