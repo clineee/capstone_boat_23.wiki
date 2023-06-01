@@ -13,13 +13,18 @@ Currently this system is split between 2 sub programs, LIDAR and Robolocalizatio
 
 2. Clone this Github repo
 
-3. Install dependencies from the head directory of the project (capstone_boat_23 by default):
+3. Run
+ * `sudo apt update`
+ * `sudo apt upgrade` 
+
+
+  Install dependencies from the head directory of the project (capstone_boat_23 by default):
    * `rosdep install --from-path src`
 
- * If that gives you issues try:
+  If that gives you issues try:
    * `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble`
 
-3. Building
+4. Building
    *Run the following commands to build the project, be su
     * `source /opt/ros/humble/local_setup.bash`
 
