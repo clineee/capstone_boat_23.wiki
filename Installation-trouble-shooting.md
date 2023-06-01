@@ -14,7 +14,7 @@ sudo apt install ros-humble-xacro
 Rosdep may also attempt and fail to install some python packages, such as Opencv, if this happens use `pip` to install these dependence separately.
 
 # Cmake error:
-Cmake may be unable to find a target when trying to build the system. By deafualt this is set to `bin`, but in rare cases it can fail to build. To resolve this, in the file `capstone_boat_23/src/articubot_one/CMakeLists.txt` try modifying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
+Cmake may be unable to find a target when trying to build the system. In the file `capstone_boat_23/src/articubot_one/CMakeLists.txt` try modifying the install PROGRAMS instruction from `bin` to `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
 Example of what the full block looks like:
 ```
 install(PROGRAMS
