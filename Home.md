@@ -12,9 +12,9 @@ The 2022 OSU capstone group has extendend the functionality of camera-based obje
 
 Module in the above diagram roughly correspond to subfolders in the GitHub repo:
 ```
-[branch]/path/to/submodule                       :  features
+capstone_boat_23/path/to/submodule               :  features
 
-[master]/articubot_one                           :  Local Area Mapping, Absolute to Relative Position Conversion
+[master]/research_vessel                         :  Local Area Mapping, Absolute to Relative Position Conversion
 [lidar]/src/lidar_transform                      :  Point Cloud Processing
 [lidar]/src/slidar_ros2                          :  Physical LIDAR data read
 [lidar]/src/multiple_object_tracking_lidar_ros2  :  Object Detection & Tracking
