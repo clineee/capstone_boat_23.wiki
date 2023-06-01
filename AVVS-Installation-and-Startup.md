@@ -39,16 +39,16 @@ Currently this system is split between 2 sub programs, LIDAR and Robolocalizatio
 
 
 ## Running the Robolocalization program
-* Now to start sim and nav2 simply run:
+   * Now to start sim and nav2 simply run:
 
-	```ros2 launch research_vessel launch_sim.launch.py world:=./src/research_vessel/worlds/obstacles.world```
+    * `ros2 launch research_vessel launch_sim.launch.py world:=./src/research_vessel/worlds/obstacles.world`
 
 Gazebo will start about 3 seconds after the sim starts, use the command ```rviz2``` to launch the robots view.
 
-* To run GPS way-point follower, change to the directory
+   * To run GPS way-point follower, change to the directory
 
- `capstone_boat_23/src/research_vessel/launch` 
+    * `capstone_boat_23/src/research_vessel/launch` 
 
 and use this command: 
 
-```python3 gpswaypointfollower.py ../config/gpswaypoints.yaml```
+    * `python3 gpswaypointfollower.py ../config/gpswaypoints.yaml`
