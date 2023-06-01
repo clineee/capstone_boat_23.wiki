@@ -5,11 +5,14 @@ The below examples use .bash, but if you are using another shell the instruction
 When installing this system from the ground up there are some systems that may not install properly when the `rosdep install --from-paths src --ignore-src -r -y --rosdistro humble` is run. Here's a list of additional commands that may need to be installed separately when running the navigation part of the project:
 
 ```
-sudo apt install ros-humble-geographic-msgs
+sudo apt install ros-humble-[missing dependency] 
+
+Example:
 sudo apt install ros-humble-xacro
-sudo apt install ros-humble-twist-mux
-sudo apt install ros-humble-robot-localization
+
 ```
+
+Rosdep may also attempt and fail to install some python packages, such as Opencv, if this happens use `pip` to install these dependence separately.
 
 # Cmake error:
 Cmake may be unable to find a target when trying to build the system. In the file `capstone_boat_23/src/articubot_one/CMakeLists.txt` try modifiying the install PROGRAMS instruction to target `${PROJECT_NAME}`. This makes the system target the specific project you are working on and not any of the default locations set by ROS2.
