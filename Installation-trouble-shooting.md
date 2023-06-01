@@ -34,10 +34,9 @@ printenv | grep -i ROS
 ```
 If the outputs on both terminals is identical after the `printenv` command then the two windows should be communicating with each other normally.
 
-[comment]: <> ( Commenting this out because its not relivant to the current versions, but could be useful later
-# Source install error:
-Certain parts of this program uses auto generated filepaths, which can sometimes do not get properly mapped.
+[comment]: <> ( Commenting this out because its not relivant to the current versions, but could be useful later)
+[comment]: <> (# Source install error:)
+[comment]: <> (Certain parts of this program uses auto generated filepaths, which can sometimes do not get properly mapped.)
 
-If running source commands return errors, check the `src/install.bash` file for the correct filepath. 
-The `COLCON_CURRENT_PREFIX` should be targeting your `capstone_boat_23/src/install/local_setup.bash`.
-)
+[comment]: <> (If running source commands return errors, check the `src/install.bash` file for the correct filepath. 
+The `COLCON_CURRENT_PREFIX` should be targeting your `capstone_boat_23/src/install/local_setup.bash`.)
