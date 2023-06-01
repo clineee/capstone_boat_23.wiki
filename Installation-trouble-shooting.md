@@ -9,7 +9,6 @@ sudo apt install ros-humble-[missing dependency]
 
 Example:
 sudo apt install ros-humble-xacro
-
 ```
 
 Rosdep may also attempt and fail to install some python packages, such as Opencv, if this happens use `pip` to install these dependence separately.
